@@ -25,7 +25,7 @@ gcodeViewer is a native macOS app that parses `.gcode` files and renders an inte
 | | |
 |---|---|
 | macOS | 14 Sonoma or later |
-| Architecture | Apple Silicon only |
+| Architecture | Universal (Apple Silicon and Intel) |
 | Xcode (to build) | 26 or later (Swift 6.2 compiler, Swift 5 language mode) |
 
 ## Installation
@@ -44,7 +44,7 @@ For development, open `gcodeViewer.xcodeproj`, select the **gcodeViewer** scheme
 
 ### Prebuilt DMG
 
-A ready-to-run build is available as `gcodeViewer.dmg` (ad-hoc signed, Apple Silicon only). Since it isn't notarized by Apple, macOS blocks it on first launch. Copy the app to `/Applications`, then remove the quarantine flag:
+A ready-to-run build is available as `gcodeViewer.dmg` (ad-hoc signed, universal: Apple Silicon and Intel). Since it isn't notarized by Apple, macOS blocks it on first launch. Copy the app to `/Applications`, then remove the quarantine flag:
 
 ```bash
 xattr -dr com.apple.quarantine /Applications/gcodeViewer.app
