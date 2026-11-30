@@ -1,3 +1,4 @@
+import AboutKit
 import SwiftUI
 import AppKit
 
@@ -25,6 +26,7 @@ struct gcodeViewerApp: App {
             CommandGroup(replacing: .newItem) { }
             // Replaces the standard text editing menu with nothing, effectively removing Cut/Copy/Paste from the Edit menu.
             CommandGroup(replacing: .textEditing) { }
+            AboutCommands(configuration: .app)
         }
     }
 }

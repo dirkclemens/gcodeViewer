@@ -17,6 +17,7 @@
 		A7C0DE000000000000000002 /* ThumbnailProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7C0DE000000000000000006 /* ThumbnailProvider.swift */; };
 		A7C0DE000000000000000003 /* gcodeViewerQLThumbnail.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A7C0DE000000000000000005 /* gcodeViewerQLThumbnail.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		A7C0DE0000000000000000F1 /* PreviewViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7C0DE0000000000000000F2 /* PreviewViewController.swift */; };
+		5F296819A70574FC46C4983C /* AboutKit in Frameworks */ = {isa = PBXBuildFile; productRef = B8439FC32EC9FDFB3966513D /* AboutKit */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -110,6 +111,9 @@
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
+			files = (
+				5F296819A70574FC46C4983C /* AboutKit in Frameworks */,
+			);
 		};
 		437B785D2F7FE75700888191 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
@@ -209,6 +213,9 @@
 			productName = gcodeViewer;
 			productReference = 437B77BF2F7F914E00888191 /* gcodeViewer.app */;
 			productType = "com.apple.product-type.application";
+			packageProductDependencies = (
+				B8439FC32EC9FDFB3966513D /* AboutKit */,
+			);
 		};
 		437B785F2F7FE75700888191 /* gcodeViewerQL */ = {
 			isa = PBXNativeTarget;
@@ -286,6 +293,9 @@
 				437B77BE2F7F914E00888191 /* gcodeViewer */,
 				437B785F2F7FE75700888191 /* gcodeViewerQL */,
 				A7C0DE00000000000000000C /* gcodeViewerQLThumbnail */,
+			);
+			packageReferences = (
+				8A13E90D9C59A2781E81829B /* XCRemoteSwiftPackageReference "AboutKit" */,
 			);
 		};
 /* End PBXProject section */
@@ -716,6 +726,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B8439FC32EC9FDFB3966513D /* AboutKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8A13E90D9C59A2781E81829B /* XCRemoteSwiftPackageReference "AboutKit" */;
+			productName = AboutKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		8A13E90D9C59A2781E81829B /* XCRemoteSwiftPackageReference "AboutKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/dirkclemens/AboutKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
 	};
 	rootObject = 437B77B72F7F914E00888191 /* Project object */;
 }
