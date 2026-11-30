@@ -53,7 +53,7 @@ final class AppState: ObservableObject {
         meshInfo = nil
         isLoading = true
         progress = 0.0
-        loadingPhase = "Parsing G-code…"
+        loadingPhase = String(localized: "Parsing G-code…")
         scene = nil
 
         let requestedVoxelSize = Float(voxelSize)
@@ -73,7 +73,7 @@ final class AppState: ObservableObject {
                 }
                 try Task.checkCancellation()
 
-                loadingPhase = "Voxelising…"
+                loadingPhase = String(localized: "Voxelising…")
                 let grid = await SurfaceExtractor.extract(
                     model: model,
                     voxelSize: requestedVoxelSize
@@ -82,13 +82,13 @@ final class AppState: ObservableObject {
                 }
                 try Task.checkCancellation()
 
-                loadingPhase = "Building mesh…"
+                loadingPhase = String(localized: "Building mesh…")
                 let mesh = await MeshBuilder.build(grid: grid)
                 try Task.checkCancellation()
 
                 progress = 1.0
                 if mesh.isEmpty {
-                    errorMessage = "No extrusion moves found in this file."
+                    errorMessage = String(localized: "No extrusion moves found in this file.")
                 } else {
                     scene = SceneBuilder.makeScene(mesh: mesh, color: nsColor)
                     meshInfo = Self.describe(mesh: mesh, grid: grid, requested: requestedVoxelSize)
@@ -109,9 +109,11 @@ final class AppState: ObservableObject {
 
     private static func describe(mesh: MeshData, grid: VoxelGrid, requested: Float) -> String {
         let triangles = mesh.triangleCount.formatted(.number)
-        var text = "\(triangles) triangles · \(String(format: "%.2f", grid.voxelSize)) mm voxels"
+        let voxel = String(format: "%.2f", grid.voxelSize)
+        var text = String(localized: "\(triangles) triangles · \(voxel) mm voxels")
         if grid.voxelSize > requested * 1.01 {
-            text += " (raised from \(String(format: "%.2f", requested)) mm — model too large)"
+            let requestedText = String(format: "%.2f", requested)
+            text += " " + String(localized: "(raised from \(requestedText) mm — model too large)")
         }
         return text
     }

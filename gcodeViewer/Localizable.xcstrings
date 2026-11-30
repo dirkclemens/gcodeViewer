@@ -1,0 +1,212 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ triangles · %@ mm voxels" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ Dreiecke · %2$@-mm-Voxel"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ triangles · %2$@ mm voxels"
+          }
+        }
+      }
+    },
+    "(raised from %@ mm — model too large)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "(von %@ mm erhöht – Modell zu groß)"
+          }
+        }
+      }
+    },
+    "Building mesh…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Netz wird erstellt …"
+          }
+        }
+      }
+    },
+    "Colour" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Farbe"
+          }
+        }
+      }
+    },
+    "Dismiss" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schließen"
+          }
+        }
+      }
+    },
+    "No extrusion moves found in this file." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In dieser Datei wurden keine Extrusionsbewegungen gefunden."
+          }
+        }
+      }
+    },
+    "No file loaded" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Datei geladen"
+          }
+        }
+      }
+    },
+    "Object colour" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Objektfarbe"
+          }
+        }
+      }
+    },
+    "Open File…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datei öffnen …"
+          }
+        }
+      }
+    },
+    "Open a .gcode file (⌘O)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine .gcode-Datei öffnen (⌘O)"
+          }
+        }
+      }
+    },
+    "Open or drag a .gcode file to render the surface" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffne eine .gcode-Datei oder zieh sie hierher, um die Oberfläche darzustellen"
+          }
+        }
+      }
+    },
+    "Open…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffnen …"
+          }
+        }
+      }
+    },
+    "Parsing G-code…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "G-Code wird gelesen …"
+          }
+        }
+      }
+    },
+    "Re-process file with current voxel size" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datei mit der aktuellen Voxelgröße neu verarbeiten"
+          }
+        }
+      }
+    },
+    "Reload" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neu laden"
+          }
+        }
+      }
+    },
+    "Reset Camera" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kamera zurücksetzen"
+          }
+        }
+      }
+    },
+    "Reset camera to default view" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kamera auf die Standardansicht zurücksetzen"
+          }
+        }
+      }
+    },
+    "Voxel resolution — smaller = more detail, slower" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voxel-Auflösung – kleiner = mehr Details, langsamer"
+          }
+        }
+      }
+    },
+    "Voxel:" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voxel:"
+          }
+        }
+      }
+    },
+    "Voxelising…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voxelisierung …"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
