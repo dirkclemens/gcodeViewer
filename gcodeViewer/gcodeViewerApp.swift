@@ -1,5 +1,6 @@
 import AboutKit
 import SwiftUI
+import UpdateKit
 import AppKit
 
 @main
@@ -8,7 +9,7 @@ struct gcodeViewerApp: App {
     @NSApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
 
     init() {
-        UpdateChecker.checkForUpdate()
+        Updater.shared.start(.app)
     }
 
     var body: some Scene {
@@ -27,6 +28,7 @@ struct gcodeViewerApp: App {
             // Replaces the standard text editing menu with nothing, effectively removing Cut/Copy/Paste from the Edit menu.
             CommandGroup(replacing: .textEditing) { }
             AboutCommands(configuration: .app)
+            UpdateCommands()
         }
     }
 }

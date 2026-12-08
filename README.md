@@ -19,6 +19,7 @@ gcodeViewer is a native macOS app that parses `.gcode` files and renders an inte
 - **Start G-code suppression** — purge and prime lines before the slicer's first layer marker are hidden
 - **Persistent settings** — voxel size, object colour and window position/size are remembered
 - **No dependencies** — Apple frameworks only (SwiftUI, SceneKit, Metal, Quick Look, simd)
+- Tells you when a new version is available, with a link to the download
 
 ## Requirements
 
@@ -152,7 +153,7 @@ build-release.zsh                 # Release build → /Applications → Quick Lo
 gcodeViewer/
 ├── gcodeViewerApp.swift          # @main entry point, AppDelegate, window frame persistence
 ├── ContentView.swift             # Root SwiftUI view, toolbar, drag & drop, overlays
-├── UpdateChecker.swift           # Version check (currently log only)
+├── Update.swift                  # UpdateKit: offers the download of a new version
 ├── Model/
 │   ├── AppState.swift            # Load pipeline, settings, scene assembly
 │   ├── Move.swift                # Move + ParsedGCode (bead estimate)

@@ -18,6 +18,7 @@
 		A7C0DE000000000000000003 /* gcodeViewerQLThumbnail.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A7C0DE000000000000000005 /* gcodeViewerQLThumbnail.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		A7C0DE0000000000000000F1 /* PreviewViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7C0DE0000000000000000F2 /* PreviewViewController.swift */; };
 		5F296819A70574FC46C4983C /* AboutKit in Frameworks */ = {isa = PBXBuildFile; productRef = B8439FC32EC9FDFB3966513D /* AboutKit */; };
+		7E1A0C4D2B9F4E0100AA0001 /* UpdateKit in Frameworks */ = {isa = PBXBuildFile; productRef = 7E1A0C4D2B9F4E0100AA0002 /* UpdateKit */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -113,6 +114,7 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			files = (
 				5F296819A70574FC46C4983C /* AboutKit in Frameworks */,
+				7E1A0C4D2B9F4E0100AA0001 /* UpdateKit in Frameworks */,
 			);
 		};
 		437B785D2F7FE75700888191 /* Frameworks */ = {
@@ -216,6 +218,7 @@
 			productType = "com.apple.product-type.application";
 			packageProductDependencies = (
 				B8439FC32EC9FDFB3966513D /* AboutKit */,
+				7E1A0C4D2B9F4E0100AA0002 /* UpdateKit */,
 			);
 		};
 		437B785F2F7FE75700888191 /* gcodeViewerQL */ = {
@@ -298,6 +301,7 @@
 			);
 			packageReferences = (
 				8A13E90D9C59A2781E81829B /* XCRemoteSwiftPackageReference "AboutKit" */,
+				7E1A0C4D2B9F4E0100AA0003 /* XCLocalSwiftPackageReference "../UpdateKit" */,
 			);
 		};
 /* End PBXProject section */
@@ -525,7 +529,7 @@
 				ENABLE_FILE_ACCESS_DOWNLOADS_FOLDER = readonly;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
-				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
 				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
@@ -568,7 +572,7 @@
 				ENABLE_FILE_ACCESS_DOWNLOADS_FOLDER = readonly;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
-				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
 				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
@@ -761,7 +765,18 @@
 			package = 8A13E90D9C59A2781E81829B /* XCRemoteSwiftPackageReference "AboutKit" */;
 			productName = AboutKit;
 		};
+		7E1A0C4D2B9F4E0100AA0002 /* UpdateKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = UpdateKit;
+		};
 /* End XCSwiftPackageProductDependency section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		7E1A0C4D2B9F4E0100AA0003 /* XCLocalSwiftPackageReference "../UpdateKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../UpdateKit;
+		};
+/* End XCLocalSwiftPackageReference section */
 
 /* Begin XCRemoteSwiftPackageReference section */
 		8A13E90D9C59A2781E81829B /* XCRemoteSwiftPackageReference "AboutKit" */ = {
